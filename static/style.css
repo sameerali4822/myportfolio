@@ -1,0 +1,10 @@
+body {
+    background: black;
+}
+h1,h3 {
+    color: white;
+    text-transform: uppercase;
+    text-align: center;
+    font-family: "Bitstream Vera Sans Mono";
+    font-weight: bolder;
+}
